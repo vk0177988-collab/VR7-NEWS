@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VR7 News - Sports Blog</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #111;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #e8491d;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            padding: 20px;
+        }
+        .post {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>VR7 News</h1>
+    <p>Your Daily Sports Updates</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Cricket</a>
+    <a href="#">Football</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="post">
+        <h2>Latest Cricket News</h2>
+        <p>India wins thrilling match in last over...</p>
+    </div>
+
+    <div class="post">
+        <h2>Football Update</h2>
+        <p>Top European clubs battle for championship...</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 VR7 News | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
